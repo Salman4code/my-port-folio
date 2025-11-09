@@ -8,8 +8,7 @@ const Hero = () => {
           <h1>
             Hi, I’m <span className="highlight">Salman Khan</span> 👋
           </h1>
-          <h2>Frontend Developer & UI Specialist</h2>
-          <p>
+          <h2>Full Stack Developer & UI Specialist</h2>  <p>
             I craft clean, scalable, and interactive web experiences using
             <strong> React</strong>, <strong>TypeScript</strong>, and modern
             design principles. I love transforming complex ideas into elegant
@@ -26,9 +25,14 @@ const Hero = () => {
         </div>
 
         <div className="hero-image">
-          <img
+          {/* <img
             src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png"
             alt="Developer Illustration"
+          /> */}
+          <img
+            src="/image/salman.jpeg"
+            alt="Salman Khan"
+            className="profile-image"
           />
         </div>
       </div>

@@ -33,7 +33,10 @@ const About = () => {
         </ul> */}
 
         <div className="cta">
-          <a href="/resume.pdf" className="btn" aria-label="Download resume">
+          {/* <a href="/resume.pdf" className="btn" aria-label="Download resume">
+            Download Resume
+          </a> */}
+          <a href="/document/SalmanCVFull.pdf" className="btn" aria-label="Download resume">
             Download Resume
           </a>
           <a href="#projects" className="btn btn-outline" aria-label="View projects">
