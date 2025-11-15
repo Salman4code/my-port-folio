@@ -8,7 +8,7 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="navbar-container">
-        <div className="logo">MyPortfolio</div>
+        <div className="logo">Salman4Code</div>
 
         <ul className={`nav-links ${isOpen ? "open" : ""}`}>
           <li><a href="#hero">Home</a></li>
